@@ -42,7 +42,7 @@ Gurugram, Haryana, India
 ---
 
 ### 🎓 Education
-* **Master of Computer Applications (MCA)** — ITM University, Gwalior, M.P. (CGPA: 7.8 / 10.0, Graduating Jun 2026)
+* **Master of Computer Applications (MCA)** — ITM University, Gwalior, M.P. (CGPA: 7.57 / 10.0, Graduating Jun 2026)
 
 ---
 

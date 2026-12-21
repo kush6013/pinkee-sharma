@@ -94,7 +94,7 @@ This repository also hosts my personal portfolio website:
 ## 🎓 Education
 
 - **Master of Computer Applications (MCA)** — ITM University, Gwalior, M.P.  
-  *CGPA: 7.8 / 10.0* | Expected Graduation: **Jun 2026**  
+  *CGPA: 7.57 / 10.0* | Expected Graduation: **Jun 2026**  
   *Relevant Coursework:* Machine Learning, Data Structures & Algorithms, DBMS, Python Programming, Cloud Computing
 
 ---
