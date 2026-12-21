@@ -10,7 +10,7 @@ Gurugram, Haryana, India
 ---
 
 ### 📥 Download / View Resume
-* 👉 **[Click here to view / download the full PDF](./Pinkee_Sharma_Resume.pdf)**
+* 👉 **[Click here to view / download the full PDF](./resume.pdf)**
 * 👉 **[Click here for LaTeX Source Code](./resume.tex)**
 
 ---
