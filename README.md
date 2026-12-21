@@ -101,11 +101,11 @@ This repository also hosts my personal portfolio website:
 
 ## 🏆 Certifications & Honours
 
-- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** (Oracle University)
-- **Oracle Fusion AI Agent Studio Certified Foundations Associate - Rel 1** (Oracle University)
-- **AWS Academy Graduate:** Cloud Foundations (Training Badge & Accredited Certificate)
-- **Foundations: Data, Data, Everywhere** (Google / Coursera)
-- **SQL (Intermediate)** (HackerRank)
+- [**Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=2CD62E02838144420C445991DFC3D13A785166382CA212C83F3CB542F4797EA0) (Oracle University)
+- [**Oracle Fusion AI Agent Studio Certified Foundations Associate - Rel 1**](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=04ED9038943932CCC969E8C2BFFB2A6541F7C4A04E94C202FB70F31F0EE03049) (Oracle University)
+- [**AWS Academy Graduate:** Cloud Foundations](https://www.credly.com/badges/54bf8d7c-179f-4d7b-bce4-d6fdb7831f05/public_url) (Credly Verified Badge)
+- [**Foundations: Data, Data, Everywhere**](https://coursera.org/share/93a9a1043dc1b094a311ec860c084dd4) (Google / Coursera)
+- [**SQL (Intermediate)**](https://www.hackerrank.com/certificates/48063f41683a) (HackerRank)
 - **Smart India Hackathon (SIH):** National Participant & Certificate of Merit
 
 ---
